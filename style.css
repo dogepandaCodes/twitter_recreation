@@ -1,0 +1,355 @@
+.twitter-font {
+font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+.background
+{
+    color:white;
+    background-color:black;
+}
+
+.url{
+    color:rgb(29, 155, 240);
+    text-decoration: none;
+}
+.url:hover{
+    text-decoration: underline;
+}
+
+
+.default{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: medium;
+}
+
+.subtle{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: small;
+    color: rgb(113, 118, 123);
+}
+
+.bold{
+    font-weight: bold;
+}
+
+.medium{
+    font-size: medium;
+}
+
+.large{
+    font-size: large;
+}
+.title{
+    font-size: x-large;
+    font-weight: bold;
+}
+
+.subtle_clickable:hover{
+    cursor: pointer;
+}
+
+.subtle_underline:hover{
+    text-decoration: underline;
+}
+
+.place_right{
+    float: right;
+}
+
+.mainpage{
+    display: flex;
+    flex-direction: row;
+}
+
+.pfp {
+    width: 50px;
+    border-radius: 25px;
+    transition: opacity 30ms;
+}
+
+.pfp:hover{
+    opacity: 0.8;
+    cursor: pointer;
+}
+
+.username {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: medium;
+    font-weight: bold;
+    vertical-align: middle;
+}
+
+.username:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.verified_logo{
+    width: 20px;
+    border-radius: 2px;
+    margin-left: 1px;
+    margin-right: 1px;
+    vertical-align: middle;
+}
+
+.verified_logo:hover{
+    cursor: pointer;
+}
+
+.greyBorder{
+    border: 1px solid rgb(80, 80, 80);
+    width: 15px;
+    margin-right: 310px;
+}
+
+.logo {
+    border-radius: 30px;
+    width: 50px;
+    height: 50px;
+    background-color: black;
+    transition: background-color 30ms;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo:hover{
+    background-color: rgb(32, 32, 32);
+    cursor: pointer;
+}
+
+.round_button {
+    color: white;
+    background-color: black;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 18px;
+    font-stretch: wider;
+    margin-right: 25px;
+    transition: background-color 30ms;
+}
+
+.round_button:hover {
+    background-color: rgb(32, 32, 32);
+    cursor: pointer;
+}
+
+.round_button:active {
+    background-color:rgb(46, 46, 46)
+}
+
+.header{
+    font-size: 20px;
+    font-weight: 700;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+
+.header:hover{
+    cursor: pointer;
+
+}
+
+.interaction{
+    background-color: black;
+    color: rgb(113, 118, 123);;
+    transition: background-color 500ms, color 500ms;
+    padding:10px;
+    border-radius: 15px;
+    font-weight: bold;
+    align-items: center;
+    height: 16px;
+}
+
+.ghostlink{
+    text-decoration: none;
+    text-decoration-line: none;
+    display: inline-block;
+}
+
+span{
+    text-decoration: none;
+}
+
+.blue_highlight:hover{
+    background-color: rgba(29, 113, 240, 0.14);
+    color:rgb(29, 115, 240);
+    cursor: pointer;
+    
+}
+
+.green_highlight:hover{
+    background-color: rgba(0,186,124, 0.14);
+    color:rgb(0,186,124);
+    cursor: pointer;
+}
+
+.pink_highlight:hover{
+    background-color: rgba(249, 24, 128, 0.14);
+    color:rgb(249, 24, 128);
+    cursor: pointer;
+}
+
+.sidebar{
+    border-right: 0.5px solid rgb(80, 80, 80);
+    height: 100vh;
+    max-width: 500px;
+    min-width: 50px;
+    flex-direction: row; 
+    justify-content: right;
+    align-items:stretch;
+    flex: 1;
+    display: flex;
+    padding-right: 10px;
+}
+
+.id{
+    display: block;
+    margin-left: 20px
+
+}
+
+.topbar{
+    margin-top: 0px;
+    margin-left: 15px;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.profile{
+    display: inline-block;
+}
+
+
+.name{
+    display: inline-block;
+    vertical-align: top;
+}
+
+.hero{
+    vertical-align: top;
+    width: 550px;
+}
+
+.content{
+    display: inline-block;
+    width: 550px;
+    height: 100%;
+}
+
+.text{
+    margin-left: 20px;
+    line-height: 24px;
+}
+
+.timeLog{
+    margin-left: 20px;
+    padding-bottom: 10px;
+    border-bottom: 0.5px solid rgb(80, 80, 80);
+}
+
+.interactions{
+    margin-top: 5px;
+    margin-left: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 35px;
+    
+}
+
+.reply{
+    background-color: rgb(22, 24, 28);
+    color: white;
+    display: block;
+    border-radius: 10px;
+    border: 1px solid rgb(80, 80, 80);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    text-align: left;
+}
+
+.bigButton{
+    display: grid;
+    grid-template-columns: 1fr;
+    margin-left: 20px;
+    margin-right: 10px;
+}
+
+.reply:hover{
+    cursor: pointer;
+}
+
+.bottom{
+    margin-top: 10px;
+    border-top: 1px solid rgb(80, 80, 80);
+}
+
+.rightbar{
+    border-left: 0.5px solid rgb(80, 80, 80);
+    height: 100vh;
+    min-width: 200px;
+    flex: 2;
+    margin-top: 10px;
+}
+
+.login{
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 310px;
+    height: 280px;
+    border: 1px solid rgb(80, 80, 80);
+    border-radius: 30px;
+    margin-left: 30px;
+    row-gap: 10px;
+    padding: 20px;
+
+}
+
+.loginOptions{
+    height: 40px;
+    border-radius: 25px;
+    margin: none;
+    border: none;
+    transition: background-color 50ms;
+}
+
+.sidelogo1{
+    height: 20px;
+    display: inline-block;
+    margin-right: 4px;
+    vertical-align: -4.5px;
+}
+
+.sidelogo2{
+    height: 20px;
+    display: inline-block;
+    margin-right: 4px;
+    vertical-align: -3px;
+}
+
+.dim:hover{
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.80)
+}
+
+.blue:hover{
+    cursor: pointer;
+    background-color: rgb(224, 236, 255)
+}
+
+
+
+
+
+
+
+
+
+;
+
+
